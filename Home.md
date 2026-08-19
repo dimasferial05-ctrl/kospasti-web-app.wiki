@@ -13,21 +13,21 @@ Menjadi platform pencarian tempat tinggal sementara (kos) nomor satu bagi mahasi
 - Last Updated: 2026-08-19
 
 ### Quick Navigation
-- [[01-Product-Plan]]
-- [[02-Problem-Statement]]
-- [User Persona](03-User-Persona)
-- [User Journey](04-User-Journey)
-- [Product Requirements Document](05-Product-Requirements-Document)
-- [Product Specification](06-Product-Specification)
-- [User Stories](07-User-Stories)
-- [User Flow](08-User-Flow)
-- [Feature Specification](09-Feature-Specification)
-- [MVP Scope](10-MVP-Scope)
-- [Design Guidelines](11-Design-Guidelines)
-- [Technical Specification](12-Technical-Specification)
-- [Data Model](13-Data-Model)
-- [API Specification](14-API-Specification)
-- [Release Plan](15-Release-Plan)
+1. [[01-Product-Plan]]
+2. [[02-Problem-Statement]]
+3. [[03-User-Persona]]
+4. [[04-User-Journey]]
+5. [[05-Product-Requirements-Document]]
+6. [[06-Product-Specification]]
+7. [[07-User-Stories]]
+8. [[08-User-Flow]]
+9. [[09-Feature-Specification]]
+10. [[10-MVP-Scope]]
+11. [[11-Design-Guidelines]]
+12. [[12-Technical-Specification]]
+13. [[13-Data-Model]]
+14. [[14-API-Specification]]
+15. [[15-Release-Plan]]
 
 ### Team
 | Role | Name |
