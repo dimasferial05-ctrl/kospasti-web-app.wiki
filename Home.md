@@ -13,7 +13,7 @@ Menjadi platform pencarian tempat tinggal sementara (kos) nomor satu bagi mahasi
 - Last Updated: 2026-08-19
 
 ### Quick Navigation
-1. [01-Product-Plan](01-Product-Plan)
+1. [Product Plan](01-Product-Plan)
 2. [Problem Statement](02-Problem-Statement)
 3. [User Persona](03-User-Persona)
 4. [User Journey](04-User-Journey)
