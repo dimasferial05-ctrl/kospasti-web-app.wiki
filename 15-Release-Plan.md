@@ -4,8 +4,8 @@
 
 ### Milestone 1 — Foundation
 - [x] Repository setup (GitHub, Wiki, Kanban Board)
-- [x] Project setup (Next.js App Router, Prisma, SQLite)
-- [x] Base UI configuration (Tailwind CSS, shadcn/ui, Lucide Icons)
+- [] Project setup (Next.js App Router, Prisma, SQLite)
+- [] Base UI configuration (Tailwind CSS, shadcn/ui, Lucide Icons)
 
 ### Milestone 2 — Core Feature
 - [ ] Pembuatan API untuk validasi Magic Link & Update Counter
